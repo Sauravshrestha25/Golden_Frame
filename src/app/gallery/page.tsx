@@ -80,7 +80,7 @@ export default function GalleryPage() {
 
     return (
         <section
-            className="bg-light-gray text-gray-700 mb-40 md:bg-[url('/images/bg_01.png')] bg-cover"
+            className="bg-light-gray text-gray-700 sm:pb-40  md:bg-[url('/images/bg_01.png')] bg-cover"
             id="gallery"
         >
             <Navbar className="text-gray-900" />
@@ -101,7 +101,7 @@ export default function GalleryPage() {
                 These are the memories we treasure and are proud to share with you.
             </p>
 
-            <div className="max-w-md sm:max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:px-12">
+            <div className="max-w-md sm:max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:px-12 ">
                 {albums.map((album: Album, i) => (
                     <Link key={album.id} href={`/gallery/${album.id}`}>
                         <div
