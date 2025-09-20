@@ -78,7 +78,9 @@ export default function RootLayout({
               <Image
                 src="/nav_logo.png"
                 alt="Karma Productions Logo"
-                className="w-36 mx-auto md:mx-0 mb-4"
+                width={120}
+                height={120}
+                className=" mx-auto md:mx-0 mb-4"
               />
               <p className="text-md">
                 Capturing your forever,<br /> one timeless moment at a time.

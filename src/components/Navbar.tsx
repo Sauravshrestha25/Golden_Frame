@@ -20,7 +20,9 @@ export default function Navbar({ className }: { className?: string }): JSX.Eleme
                     <Image
                         src="/nav_logo.svg"
                         alt="karma productions"
-                        className="w-20 sm:w-40 pt-2"
+                        width={0}
+                        height={0}
+                        className="w-20 h-20 sm:w-40 sm:h-30 pt-2"
                     />
                 </Link>
             </div>

@@ -21,7 +21,7 @@ const About = () => {
                     priority
                     className="brightness-[0.7] saturate-50 "
                 />
-                <Navbar className="absolute inset-0" />
+                <Navbar className="absolute inset-0 mt-0 pt-0" />
 
             </div>
             <div className="flex items-center justify-center text-center px-4">
@@ -58,7 +58,7 @@ const About = () => {
             </div>
             <Services />
             {/* Philosophy & Process Section */}
-            <div className="bg-red-50 md:mt-20 py-24 px-4 md:px-12">
+            <div className="bg-gray-100 md:mt-20 py-24 px-4 md:px-12">
                 <div className="container mx-auto max-w-4xl text-center">
                     <h2 className="text-6xl font-tangerine font-bold mb-6">
                         Our Process

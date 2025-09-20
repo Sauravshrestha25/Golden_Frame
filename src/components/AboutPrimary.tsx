@@ -132,11 +132,16 @@ const AboutPrimary = () => {
                 ref={firstRef}
                 className="flex flex-row-reverse items-center gap-20 py-24 pb-10 sm:pb-24 px-4 md:px-12 text-center max-w-7xl mx-auto"
             >
+
                 <Image
                     src="/nav_logo.png"
-                    alt=""
-                    className="hidden sm:block w-40 align-center"
+                    alt="Karma Productions"
+                    width={120}
+                    height={120}
+                    className="hidden sm:block "
+
                 />
+
                 <div>
                     <h2 className="text-5xl sm:text-8xl font-tangerine font-bold mb-4">
                         The Karma Experience
@@ -151,7 +156,7 @@ const AboutPrimary = () => {
             </div>
 
             {/* Services & Counter Section */}
-            <div className='bg-red-50'>
+            <div className='bg-gray-100'>
                 <div ref={sidesRef} className="md:max-w-6xl mx-auto p-4 flex flex-col-reverse justify-center items-center sm:flex-row gap-10 sm:gap-10">
                     <div className="grid grid-cols-2 items-center justify-center gap-8">
                         <div>
@@ -174,7 +179,7 @@ const AboutPrimary = () => {
                         </div>
                         <div>
                             <div className="text-4xl sm:text-6xl font-bold sm:pt-4 sm:pb-4">
-                                <Counter end={1} duration={100} suffix={"M+"} />
+                                <Counter end={450} duration={100} suffix={"K+"} />
                             </div>
                             <p className="text-md sm:text-xl font-bold">PHOTOS DELIVERED</p>
                             <p className="text-sm">
@@ -183,7 +188,7 @@ const AboutPrimary = () => {
                         </div>
                         <div>
                             <div className="text-4xl sm:text-6xl font-bold sm:pt-4 sm:pb-4">
-                                <Counter end={45} duration={600} suffix={"+"} />
+                                <Counter end={25} duration={600} suffix={"+"} />
                             </div>
                             <p className="text-md sm:text-xl font-bold">VIDEOS PRODUCED</p>
                             <p className="text-sm">
@@ -202,7 +207,30 @@ const AboutPrimary = () => {
 
             </div>
 
-            {/* Testimonial Section */} <div className="relative py-24 px-4 md:px-12"> {/* Background image layer */} <div className="absolute inset-0 bg-[url('/images/bg_01.png')] bg-cover bg-center blur-2xl"></div> {/* Content layer */} <div className="relative container mx-auto max-w-3xl text-center"> <p className="text-8xl font-bold font-tangerine mb-12">Kind Words</p> <div className="relative overflow-hidden mb-8"> <blockquote className="italic text-xl md:text-2xl mb-4 leading-relaxed"> “{testimonials[current].text}” </blockquote> <span className="block font-bold text-right"> — {testimonials[current].author} </span> </div> {/* Slider controls */} <div className="flex justify-center gap-4"> <button className="w-12 h-12 rounded-full bg-red-700 text-white flex items-center justify-center hover:scale-105 hover:bg-red-800 transition-colors" onClick={prevTestimonial} > <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" > <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" /> </svg> </button> <button className="w-12 h-12 rounded-full bg-red-700 text-white flex items-center justify-center hover:bg-red-800 hover:scale-105 transition-colors" onClick={nextTestimonial} > <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" > <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /> </svg> </button> </div> </div> </div>
+            {/* Testimonial Section */}
+            <div className="relative py-24 px-4 md:px-12">
+                {/* Background image layer */}
+                <div className="absolute inset-0 bg-[url('/images/bg_01.png')] bg-cover bg-center blur-2xl"></div>
+                {/* Content layer */}
+                <div className="relative container mx-auto max-w-3xl text-center">
+                    <p className="text-8xl font-bold font-tangerine mb-12">Kind Words</p>
+                    <div className="relative overflow-hidden mb-8">
+                        <blockquote className="italic text-xl md:text-2xl mb-4 leading-relaxed"> “{testimonials[current].text}” </blockquote>
+                        <span className="block font-bold text-right"> — {testimonials[current].author} </span>
+                    </div>
+                    {/* Slider controls */}
+                    <div className="flex justify-center gap-4">
+                        <button className="w-12 h-12 rounded-full bg-red-700 text-white flex items-center justify-center hover:scale-105 hover:bg-red-800 transition-colors" onClick={prevTestimonial} >
+                            <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" >
+                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
+                            </svg>
+                        </button>
+                        <button className="w-12 h-12 rounded-full bg-red-700 text-white flex items-center justify-center hover:bg-red-800 hover:scale-105 transition-colors" onClick={nextTestimonial} >
+                            <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" > <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /> </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
 
             {/* Meet the Artist Section */}
             <div ref={addToBottomRefs} className="py-24 px-4 md:px-12 bg-white">

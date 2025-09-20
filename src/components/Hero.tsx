@@ -42,6 +42,7 @@ export default function Hero() {
                     alt="Nepali wedding photography"
                     layout="fill"
                     objectFit="cover"
+                    className='w-full h-100vh'
                     priority
                 />
                 <div className="absolute inset-0 bg-black opacity-30"></div>
