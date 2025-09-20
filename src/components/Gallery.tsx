@@ -114,7 +114,7 @@ export default function Gallery(): JSX.Element {
             </p>
 
             <div className="flex items-center justify-center">
-                <div className="sm:max-w-7xl grid grid-cols-1 sm:grid-cols-3 gap-4 md:px-12">
+                <div className="sm:max-w-7xl grid grid-cols-1 sm:grid-cols-3 gap-2 md:px-12">
                     {pics.map((photo, i) => (
                         <div
                             ref={(el) => {
@@ -127,8 +127,8 @@ export default function Gallery(): JSX.Element {
                                 src={`/images/top/${photo.photos}`}
                                 alt=""
                                 width={250}
-                                height={300}
-                                className="w-[250px] h-[300px] sm:w-[300px] sm:h-[350px] object-cover transform transition-transform duration-500 group-hover:scale-105 py-4 break-inside-avoid"
+                                height={200}
+                                className="w-[250px] h-[200px] sm:w-[300px] sm:h-[250px] object-cover transform transition-transform duration-500 group-hover:scale-105  break-inside-avoid"
                             />
                         </div>
                     ))}

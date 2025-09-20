@@ -93,8 +93,8 @@ export default function RootLayout({
               <ul className="space-y-2 text-md">
                 <li><Link href="/" className="hover:text-red-700 transition-colors">Home</Link></li>
                 <li><Link href="/about" className="hover:text-red-700 transition-colors">About Us</Link></li>
-                <li><Link href="/creations" className="hover:text-red-700 transition-colors">Portfolio</Link></li>
-                <li><Link href="/the-process" className="hover:text-red-700 transition-colors">The Process</Link></li>
+                <li><Link href="/gallery" className="hover:text-red-700 transition-colors">Portfolio</Link></li>
+
               </ul>
             </div>
 

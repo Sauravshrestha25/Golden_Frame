@@ -14,13 +14,12 @@ export default function Hero() {
     useEffect(() => {
         if (refHero.current) {
             gsap.fromTo(
-                refHero.current.children, // animate all children (headline, subtitle, button)
-                { y: 90, opacity: 0 },
+                refHero.current, // animate all children (headline, subtitle, button)
+                { y: 190, opacity: 0 },
                 {
                     y: 0,
                     opacity: 1,
                     duration: 1,
-                    stagger: 0.2,
                     ease: "linear",
                     scrollTrigger: {
                         trigger: refHero.current,
