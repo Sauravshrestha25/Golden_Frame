@@ -1,10 +1,18 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Next.js Application
 
-## Getting Started
+This project is built using Next.js, bootstrapped with create-next-app. It uses Tailwind CSS for styling and EmailJS for sending emails from the frontend.
 
-First, run the development server:
+Getting Started
+Install Dependencies
+npm install
+# or
+yarn install
+# or
+pnpm install
+# or
+bun install
 
-```bash
+Run the Development Server
 npm run dev
 # or
 yarn dev
@@ -12,25 +20,43 @@ yarn dev
 pnpm dev
 # or
 bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Open http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+in your browser. The application will reload automatically as you modify and save files.
 
-## Learn More
+Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+The main entry page is located at:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+app/page.tsx
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Deploy on Vercel
+Editing this file will update the UI immediately.
+This project uses:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+next/font
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+to load the Geist font
+
+Tailwind CSS for styling and responsive design
+
+EmailJS for sending emails directly from the frontend
+
+Learn More
+
+Next.js Documentation: https://nextjs.org/docs
+
+Interactive Next.js Tutorial: https://nextjs.org/learn
+
+GitHub Repository: https://github.com/vercel/next.js
+
+Tailwind CSS: https://tailwindcss.com
+
+EmailJS: https://www.emailjs.com
+
+Deployment
+
+https://nepalkarmaproductions.vercel.app/
+
