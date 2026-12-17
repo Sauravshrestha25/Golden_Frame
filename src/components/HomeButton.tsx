@@ -10,6 +10,7 @@ const HomeButton: React.FC = () => {
           alt="Golden Frame home"
           width={56}
           height={56}
+          className="grayscale invert"
         />
       </div>
     </Link>

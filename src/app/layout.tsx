@@ -1,6 +1,6 @@
 import "./globals.css";
 import type { Metadata } from "next"
-import { FaInstagram, FaFacebook, FaEnvelope, FaYoutube, FaLocationArrow } from "react-icons/fa";
+import { FaInstagram, FaFacebook, FaEnvelope, FaYoutube, FaLocationArrow, FaPhone } from "react-icons/fa";
 import HomeButton from "@/components/HomeButton";
 import { Poppins } from "next/font/google";
 import { Tangerine } from "next/font/google";
@@ -80,7 +80,7 @@ export default function RootLayout({
                 alt="Golden Frame Logo"
                 width={120}
                 height={120}
-                className=" mx-auto md:mx-0 mb-4"
+                className="mx-auto mb-4 grayscale invert md:mx-0"
               />
               <p className="text-md">
                 Capturing your forever,<br /> one timeless moment at a time.
@@ -105,9 +105,13 @@ export default function RootLayout({
               <ul className="space-y-4">
                 <li className="flex items-center justify-center md:justify-start">
                   <FaEnvelope className="mr-2" />
-                  <a href="mailto: karmaproductionsktm@gmail.com" className="hover:text-red-700 transition-colors">
-                    karmaproductionsktm@gmail.com
+                  <a href="mailto:goldenframe@gmail.com" className="hover:text-red-700 transition-colors">
+                    goldenframe@gmail.com
                   </a>
+                </li>
+                <li className="flex items-center justify-center md:justify-start">
+                  <FaPhone className="mr-2" aria-hidden="true" />
+                  <span>+977 98XX XXX 472 (sample)</span>
                 </li>
                 <li className="flex items-center justify-center md:justify-start space-x-4 text-xl">
                   <a href="https://www.instagram.com/nepal_karmaproductions/" target="_blank" rel="noopener noreferrer" className="hover:text-red-700 transition-colors">
@@ -121,7 +125,10 @@ export default function RootLayout({
                   </a>
                 </li>
                 <li className='flex items-center justify-center md:justify-start'>
-                  <FaLocationArrow className='mr-2' /><a href="https://maps.app.goo.gl/nCQfdcRw5pVweCxm8">Golden Frame, Kathmandu</a>
+                  <FaLocationArrow className="mr-2" aria-hidden="true" />
+                  <a href="https://www.google.com/maps/search/?api=1&query=Kathmandu%2C%20Nepal" className="hover:text-red-700 transition-colors">
+                    Kathmandu, Nepal
+                  </a>
                 </li>
 
 

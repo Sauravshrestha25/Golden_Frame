@@ -80,10 +80,10 @@ export default function GalleryPage() {
 
     return (
         <section
-            className="bg-light-gray text-gray-700 sm:pb-40 md:bg-[url('/images/wedding-gallery-backdrop.webp')] bg-cover"
+            className="bg-light-gray text-gray-700 sm:pb-40 md:bg-[url('/images/bg_01.png')] bg-cover"
             id="gallery"
         >
-            <Navbar className="text-gray-900" />
+            <Navbar className="text-gray-900" onLight />
 
             <h2
                 ref={headingRef}

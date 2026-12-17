@@ -138,7 +138,7 @@ const AboutPrimary = () => {
                     alt="Golden Frame"
                     width={120}
                     height={120}
-                    className="hidden sm:block "
+                    className="hidden grayscale invert sm:block"
 
                 />
 
@@ -210,7 +210,7 @@ const AboutPrimary = () => {
             {/* Testimonial Section */}
             <div className="relative py-24 px-4 md:px-12">
                 {/* Background image layer */}
-                <div className="absolute inset-0 bg-[url('/images/wedding-backdrop.webp')] bg-cover bg-center blur-2xl"></div>
+                <div className="absolute inset-0 bg-[url('/images/bg_01.png')] bg-cover bg-center blur-2xl"></div>
                 {/* Content layer */}
                 <div className="relative container mx-auto max-w-3xl text-center">
                     <p className="text-8xl font-bold font-tangerine mb-12">Kind Words</p>
@@ -252,7 +252,6 @@ const AboutPrimary = () => {
                             sizes="384px"
                             className="object-cover transform transition-transform duration-500 hover:scale-105"
                         />
-                        <p className="absolute bottom-3 right-3 rounded bg-black/70 px-2 py-1 text-xs text-white">AI-generated portrait</p>
                         <a href="https://www.instagram.com/nepal_karmaproductions/" target="_blank" rel="noopener noreferrer" className="hover:text-red-700 transition-colors"><FaInstagram /></a>
                         <a href="https://www.facebook.com/profile.php?id=100084240094604" target="_blank" rel="noopener noreferrer" className="hover:text-red-700 transition-colors"><FaFacebook /></a>
                     </div>

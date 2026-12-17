@@ -14,7 +14,7 @@ const About = () => {
             {/* Hero Section */}
             <div className="relative  h-[20vh] w-full overflow-hidden">
                 <Image
-                    src="/images/wedding-about.webp"
+                    src="/images/about.png"
                     alt=""
                     fill
                     sizes="100vw"
@@ -53,7 +53,6 @@ const About = () => {
                             sizes="384px"
                             className="object-cover transform transition-transform duration-500 hover:scale-105"
                         />
-                        <p className="absolute bottom-3 right-3 rounded bg-black/70 px-2 py-1 text-xs text-white">AI-generated portrait</p>
                     </div>
                 </div>
             </div>

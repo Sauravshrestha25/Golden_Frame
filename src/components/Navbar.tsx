@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import Image from "next/image";
 
-export default function Navbar({ className }: { className?: string }): JSX.Element {
+export default function Navbar({ className, onLight = false }: { className?: string; onLight?: boolean }): JSX.Element {
     const pathname = usePathname(); // get current route
 
     const linkClass = (path: string) =>
@@ -22,7 +22,7 @@ export default function Navbar({ className }: { className?: string }): JSX.Eleme
                         alt="Golden Frame"
                         width={96}
                         height={96}
-                        className="w-16 h-16 sm:w-24 sm:h-24"
+                        className={`w-16 h-16 sm:w-24 sm:h-24 ${onLight ? "grayscale invert" : ""}`}
                     />
                 </Link>
             </div>

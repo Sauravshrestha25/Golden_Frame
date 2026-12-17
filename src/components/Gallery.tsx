@@ -93,7 +93,7 @@ export default function Gallery(): JSX.Element {
             id="gallery"
         >
             {/* Background image with blur */}
-            <div className="absolute inset-0 bg-[url('/images/wedding-gallery-backdrop.webp')] bg-cover bg-center filter blur-sm -z-10" />
+            <div className="absolute inset-0 bg-[url('/images/bg3.png')] bg-cover bg-center filter blur-sm -z-10" />
 
             {/* Marquee text container */}
             <div className="absolute inset-0 -z-10 overflow-hidden">

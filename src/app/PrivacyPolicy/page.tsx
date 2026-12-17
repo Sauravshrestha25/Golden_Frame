@@ -11,7 +11,7 @@ export default function PrivacyPolicyPage() {
                         alt="Golden Frame Logo"
                         width={96}
                         height={96}
-                        className="w-24 mb-4"
+                        className="mb-4 w-24 grayscale invert"
                     />
                     <div className="w-16 h-1 bg-red-700 mx-auto mb-8"></div>
                 </div>
@@ -46,7 +46,10 @@ export default function PrivacyPolicyPage() {
                 <hr />
                 <h2 className="text-2xl font-marcellus font-bold mt-8 mb-4">Contact Us</h2>
                 <p className="leading-relaxed">
-                    If you have any questions about this privacy policy, please contact us at karmaproductionsktm@gmail.com.
+                    If you have any questions about this privacy policy, please contact us at{" "}
+                    <a href="mailto:goldenframe@gmail.com" className="underline hover:text-red-700">
+                        goldenframe@gmail.com
+                    </a>.
                 </p>
             </div>
         </main>

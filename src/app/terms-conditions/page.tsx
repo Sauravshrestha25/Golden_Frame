@@ -11,7 +11,7 @@ export default function TermsAndConditionsPage() {
                         alt="Golden Frame Logo"
                         width={96}
                         height={96}
-                        className="w-24 mb-4"
+                        className="mb-4 w-24 grayscale invert"
                     />
                     <div className="w-16 h-1 bg-red-700 mx-auto mb-8"></div>
                 </div>
