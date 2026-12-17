@@ -148,7 +148,25 @@ export default function RootLayout({
 
           </div>
 
-          <p>  &copy; 2025 Golden Frame. All rights reserved.</p>
+          <div className="container grid w-full items-center gap-3 pb-4 md:grid-cols-[1fr_auto_1fr]">
+            <p className="text-center md:col-start-2">&copy; 2025 Golden Frame. All rights reserved.</p>
+            <a
+              href="https://kagegenstudios.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 justify-self-end rounded-full bg-neutral-900 px-3 py-2 text-xs text-white hover:bg-neutral-800"
+            >
+              <span>Website by:</span>
+              <Image
+                src="/kagegen-logo.png"
+                alt="Kagegen Studios"
+                width={1040}
+                height={244}
+                className="h-[17px] w-auto"
+                sizes="73px"
+              />
+            </a>
+          </div>
         </footer>
       </body>
     </html>
