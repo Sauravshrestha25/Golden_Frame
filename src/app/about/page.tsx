@@ -14,12 +14,12 @@ const About = () => {
             {/* Hero Section */}
             <div className="relative  h-[20vh] w-full overflow-hidden">
                 <Image
-                    src="/images/about.png"
-                    alt="Couple enjoying a moment in a beautiful setting"
-                    layout="fill"
-                    objectFit="cover"
-                    priority
-                    className="brightness-[0.7] saturate-50 "
+                    src="/images/wedding-about.webp"
+                    alt=""
+                    fill
+                    sizes="100vw"
+                    className="object-cover brightness-[0.7] saturate-50"
+                    preload
                 />
                 <Navbar className="absolute inset-0 mt-0 pt-0" />
 
@@ -39,7 +39,7 @@ const About = () => {
                             The Heart Behind the Lens
                         </h2>
                         <p className="text-lg leading-relaxed mb-6">
-                            My name is Sanoj Byanjankar, and I am the heart behind the lens at Karma Productions. What started as a simple passion for photography evolved into a mission to capture the unscripted, beautiful chaos of a wedding day. I believe every couple has a unique story, and my goal is to document it in a way that feels authentic, heartfelt, and timeless.
+                            My name is Sarad Shrestha, and I am the heart behind the lens at Golden Frame. What started as a simple passion for photography evolved into a mission to capture the unscripted, beautiful chaos of a wedding day. I believe every couple has a unique story, and my goal is to document it in a way that feels authentic, heartfelt, and timeless.
                         </p>
                         <p className="text-lg leading-relaxed">
                             I focus on unobtrusive, candid storytelling, allowing you to fully experience every moment without feeling like you’re on a photoshoot. It’s not just about taking pictures; it’s about preserving your memories so you can relive them with the same emotion for years to come.
@@ -47,12 +47,13 @@ const About = () => {
                     </div>
                     <div className="relative w-full h-96 max-w-sm rounded-lg shadow-xl overflow-hidden">
                         <Image
-                            src="/Artist.png"
-                            alt="Sanoj Byanjankar - Karma Productions"
-                            layout="fill"
-                            objectFit="cover"
-                            className="transform transition-transform duration-500 hover:scale-105"
+                            src="/founder-portrait.jpg"
+                            alt="Illustrative portrait of a wedding photographer holding a camera"
+                            fill
+                            sizes="384px"
+                            className="object-cover transform transition-transform duration-500 hover:scale-105"
                         />
+                        <p className="absolute bottom-3 right-3 rounded bg-black/70 px-2 py-1 text-xs text-white">AI-generated portrait</p>
                     </div>
                 </div>
             </div>

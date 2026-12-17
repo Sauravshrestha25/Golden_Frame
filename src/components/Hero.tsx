@@ -37,12 +37,12 @@ export default function Hero() {
             {/* Background Image with Overlay */}
             <div className="absolute inset-0">
                 <Image
-                    src="/images/contact_bg.png"
-                    alt="Nepali wedding photography"
-                    layout="fill"
-                    objectFit="cover"
-                    className='w-full h-100vh'
-                    priority
+                    src="/images/wedding-hero.webp"
+                    alt=""
+                    fill
+                    sizes="100vw"
+                    className="object-cover object-[82%_center] lg:object-center"
+                    preload
                 />
                 <div className="absolute inset-0 bg-black opacity-30"></div>
             </div>

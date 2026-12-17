@@ -18,11 +18,11 @@ export default function Navbar({ className }: { className?: string }): JSX.Eleme
             <div className="md:flex-shrink-0 ">
                 <Link href="/">
                     <Image
-                        src="/nav_logo.svg"
-                        alt="karma productions"
-                        width={0}
-                        height={0}
-                        className="w-20 h-20 sm:w-40 sm:h-30 pt-2"
+                        src="/golden-frame-logo.png"
+                        alt="Golden Frame"
+                        width={96}
+                        height={96}
+                        className="w-16 h-16 sm:w-24 sm:h-24"
                     />
                 </Link>
             </div>

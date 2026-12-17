@@ -1,11 +1,13 @@
 "use client";
 import React, { JSX, useRef, useEffect } from "react";
-import { pics } from "@/data/photos";
+import { albums } from "@/data/albums";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Image from "next/image";
 
 gsap.registerPlugin(ScrollTrigger);
+
+const featuredPhotos = albums.flatMap((album) => album.photos).slice(0, 15);
 
 export default function Gallery(): JSX.Element {
     const refHero = useRef<HTMLParagraphElement>(null);
@@ -91,7 +93,7 @@ export default function Gallery(): JSX.Element {
             id="gallery"
         >
             {/* Background image with blur */}
-            <div className="absolute inset-0 bg-[url('/images/bg3.png')] bg-cover bg-center filter blur-sm -z-10" />
+            <div className="absolute inset-0 bg-[url('/images/wedding-gallery-backdrop.webp')] bg-cover bg-center filter blur-sm -z-10" />
 
             {/* Marquee text container */}
             <div className="absolute inset-0 -z-10 overflow-hidden">
@@ -99,32 +101,33 @@ export default function Gallery(): JSX.Element {
                     ref={marqueeRef}
                     className="inline-block whitespace-nowrap font-poppins font-extrabold text-gray-200 text-7xl md:text-9xl mt-30 md:mt-10"
                 >
-                    KARMA PRODUCTIONS&nbsp;&nbsp;&nbsp;&nbsp;
+                    GOLDEN FRAME&nbsp;&nbsp;&nbsp;&nbsp;
                 </div>
             </div>
 
             <p
                 ref={refHero}
-                className="z-50 font-marcellus text-md sm:text-xl leading-relaxed sm:text-center sm:mb-24 sm:mt-10 sm:max-w-6xl mx-auto"
+                className="z-50 font-marcellus text-md sm:text-xl leading-relaxed sm:text-center sm:mt-10 sm:max-w-6xl mx-auto"
             >
-                At Karma Productions, we capture life’s most beautiful moments with
+                At Golden Frame, we capture life’s most beautiful moments with
                 timeless elegance and genuine emotion. More than photographers, we’re
                 storytellers—turning candid glances, joyful tears, and quiet smiles into
                 memories that last a lifetime.
             </p>
+            <p className="mb-8 mt-3 text-sm text-gray-600 sm:text-center">AI-generated wedding concepts</p>
 
             <div className="flex items-center justify-center">
                 <div className="sm:max-w-7xl grid grid-cols-1 sm:grid-cols-3 gap-2 md:px-12">
-                    {pics.map((photo, i) => (
+                    {featuredPhotos.map((photo, i) => (
                         <div
                             ref={(el) => {
                                 if (el) cardRefs.current[i] = el;
                             }}
-                            key={photo.id}
+                            key={photo}
                             className="relative group shadow-xl cursor-pointer"
                         >
                             <Image
-                                src={`/images/top/${photo.photos}`}
+                                src={photo}
                                 alt=""
                                 width={250}
                                 height={200}

@@ -46,13 +46,13 @@ const Stories: React.FC = () => {
                         className="relative group flex flex-col gap-10"
                     >
                         <Image
-                            src={album.coverImage}
-                            alt={album.coupleName}
+                            src={album.photos[0]}
+                            alt={album.title}
                             width={350}
                             height={400}
                             className="relative z-10 h-80 w-60 sm:h-160 sm:w-120 object-cover transform transition-transform duration-500 hover:scale-105"
                         />
-                        <p className='hidden group-hover:flex absolute z-20 inset-0 text-center  justify-center items-center hover:backdrop-blur-md transition-all duration-300 ease-in-out font-great-vibes text-5xl text-white'>{album.coupleName}</p>
+                        <p className='hidden group-hover:flex absolute z-20 inset-0 text-center  justify-center items-center hover:backdrop-blur-md transition-all duration-300 ease-in-out font-great-vibes text-5xl text-white'>{album.title}</p>
                         <Link
                             href={`/gallery/${album.id}`}
                             className="z-20 flex items-center justify-center text-xl hover:border-b-2 hover:border rounded   "

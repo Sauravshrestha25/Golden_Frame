@@ -7,8 +7,10 @@ export default function TermsAndConditionsPage() {
             <div className="container mx-auto max-w-4xl">
                 <div className="flex flex-col items-center justify-center mb-8">
                     <Image
-                        src="/nav_logo.png"
-                        alt="Karma Productions Logo"
+                        src="/golden-frame-logo.png"
+                        alt="Golden Frame Logo"
+                        width={96}
+                        height={96}
                         className="w-24 mb-4"
                     />
                     <div className="w-16 h-1 bg-red-700 mx-auto mb-8"></div>

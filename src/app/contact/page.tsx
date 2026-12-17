@@ -5,7 +5,7 @@ import { FaEnvelope, FaInstagram, FaFacebook, FaYoutube, FaLocationArrow } from 
 
 export default function contact() {
     return (
-        <section className="flex flex-col  items-center justify-center  md:bg-[url('/images/bg_01.png')] bg-cover  bg-center pb-10   ">
+        <section className="flex flex-col items-center justify-center md:bg-[linear-gradient(#ffffffd9,#ffffffd9),url('/images/wedding-backdrop.webp')] bg-cover bg-center pb-10">
 
 
 
@@ -33,7 +33,7 @@ export default function contact() {
                             </a>
                         </li>
                         <li className='flex items-center justify-center md:justify-start'>
-                            <FaLocationArrow className='mr-2 ' /><a href="https://maps.app.goo.gl/nCQfdcRw5pVweCxm8">Karma Productions, kathmandu</a>
+                            <FaLocationArrow className='mr-2 ' /><a href="https://maps.app.goo.gl/nCQfdcRw5pVweCxm8">Golden Frame, Kathmandu</a>
                         </li>
 
 

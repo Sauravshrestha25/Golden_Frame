@@ -108,7 +108,7 @@ const AboutPrimary = () => {
 
     const testimonials = [
         {
-            text: "Karma Productions captured every smile, every tear — our wedding photos are pure magic!",
+            text: "Our wedding photos are pure magic!",
             author: "Eva & Amit",
         },
         {
@@ -134,8 +134,8 @@ const AboutPrimary = () => {
             >
 
                 <Image
-                    src="/nav_logo.png"
-                    alt="Karma Productions"
+                    src="/golden-frame-logo.png"
+                    alt="Golden Frame"
                     width={120}
                     height={120}
                     className="hidden sm:block "
@@ -144,10 +144,10 @@ const AboutPrimary = () => {
 
                 <div>
                     <h2 className="text-5xl sm:text-8xl font-tangerine font-bold mb-4">
-                        The Karma Experience
+                        The Golden Frame Experience
                     </h2>
                     <p className="text-md sm:text-xl leading-relaxed">
-                        At Karma Productions, we believe that true beauty lies in the genuine,
+                        At Golden Frame, we believe that true beauty lies in the genuine,
                         unscripted moments. Our passion is to preserve the authentic emotions of
                         your auspicious day, creating a timeless visual narrative that reflects
                         your unique love story.
@@ -202,7 +202,7 @@ const AboutPrimary = () => {
 
             {/* Stories Section */}
             <div ref={storiesRef} className="bg-white relative flex flex-col items-center sm:gap-10 sm:m-20 sm:mb-10">
-                <div className='hidden md:block absolute inset-0 -z-10    font-poppins font-extrabold text-gray-200 text-9xl mt-10 w-full '>KARMA <br />PRODUCTIONS</div>
+                <div className='hidden md:block absolute inset-0 -z-10    font-poppins font-extrabold text-gray-200 text-9xl mt-10 w-full '>GOLDEN <br />FRAME</div>
                 <Stories />
 
             </div>
@@ -210,7 +210,7 @@ const AboutPrimary = () => {
             {/* Testimonial Section */}
             <div className="relative py-24 px-4 md:px-12">
                 {/* Background image layer */}
-                <div className="absolute inset-0 bg-[url('/images/bg_01.png')] bg-cover bg-center blur-2xl"></div>
+                <div className="absolute inset-0 bg-[url('/images/wedding-backdrop.webp')] bg-cover bg-center blur-2xl"></div>
                 {/* Content layer */}
                 <div className="relative container mx-auto max-w-3xl text-center">
                     <p className="text-8xl font-bold font-tangerine mb-12">Kind Words</p>
@@ -238,14 +238,21 @@ const AboutPrimary = () => {
                     <div className="text-center md:text-left order-2 md:order-1">
                         <h3 className="text-6xl font-bold font-tangerine mb-4">Meet the Artist</h3>
                         <p className="text-lg leading-relaxed mb-6 font-marcellus">
-                            <b>Sanoj Byanjankar</b> is the heart behind the lens at Karma Productions. With a passion for genuine moments and a keen eye for detail, he transforms fleeting emotions into timeless art. Sanoj&apos;s approach is rooted in creating a comfortable, enjoyable experience that allows your authentic story to unfold naturally.
+                            <b>Sarad Shrestha</b> is the heart behind the lens at Golden Frame. With a passion for genuine moments and a keen eye for detail, he transforms fleeting emotions into timeless art. Sarad&apos;s approach is rooted in creating a comfortable, enjoyable experience that allows your authentic story to unfold naturally.
                         </p>
                         <a href="/about" className="px-6 py-3 border-2 border-red-700 text-red-700 rounded-full hover:bg-red-700 hover:text-white transition-colors uppercase tracking-wider font-semibold">
                             Learn More
                         </a>
                     </div>
                     <div className="relative w-full h-96 max-w-sm rounded-lg shadow-xl overflow-hidden order-1 md:order-2">
-                        <Image src="/Artist.png" alt="Sanoj Byanjankar" layout="fill" objectFit="cover" className="transform transition-transform duration-500 hover:scale-105" />
+                        <Image
+                            src="/founder-portrait.jpg"
+                            alt="Illustrative portrait of a wedding photographer holding a camera"
+                            fill
+                            sizes="384px"
+                            className="object-cover transform transition-transform duration-500 hover:scale-105"
+                        />
+                        <p className="absolute bottom-3 right-3 rounded bg-black/70 px-2 py-1 text-xs text-white">AI-generated portrait</p>
                         <a href="https://www.instagram.com/nepal_karmaproductions/" target="_blank" rel="noopener noreferrer" className="hover:text-red-700 transition-colors"><FaInstagram /></a>
                         <a href="https://www.facebook.com/profile.php?id=100084240094604" target="_blank" rel="noopener noreferrer" className="hover:text-red-700 transition-colors"><FaFacebook /></a>
                     </div>

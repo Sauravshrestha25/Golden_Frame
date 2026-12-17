@@ -3,50 +3,60 @@ import { Album } from "@/types/types";
 export const albums: Album[] = [
   {
     id: 1,
-    coupleName: "Jane & John",
-    coverImage: "/images/Adam-Eve1/cover.png",
-    description:
-      "A day filled with laughter, love, and unforgettable moments. Truly a magical celebration of their journey together.",
-    photos: ["cover.png", "2.png", "3.png"],
+    title: "A Newari Courtyard Wedding",
+    description: "A wedding in a brick courtyard, with red silk, marigolds and family rituals.",
+    photos: [
+      "/images/Adam-Eve1/cover.webp",
+      "/images/Adam-Eve1/2.webp",
+      "/images/Adam-Eve1/3.webp",
+    ],
   },
   {
     id: 2,
-    coupleName: "Jane & John",
-    coverImage: "/images/Adam-Eve2/cover.png",
-    description:
-      "An intimate and beautiful celebration where every detail sparkled with joy and love.",
-    photos: ["cover.png"],
+    title: "A Garden Reception",
+    description: "A quiet walk through a garden as the reception lights come on.",
+    photos: [
+      "/images/Adam-Eve2/cover.webp",
+    ],
   },
   {
     id: 3,
-    coupleName: "Jane & John",
-    coverImage: "/images/Adam-Eve3/cover.png",
-    description:
-      "A perfect day that radiated happiness and created memories to last a lifetime.",
-    photos: ["cover.png", "2.png", "3.png"],
+    title: "Vows by the Lake",
+    description: "A lakeside wedding with misty hills, soft rain and a shared umbrella.",
+    photos: [
+      "/images/Adam-Eve3/cover.webp",
+      "/images/Adam-Eve3/2.webp",
+      "/images/Adam-Eve3/3.webp",
+    ],
   },
   {
     id: 4,
-    coupleName: "Jane & John",
-    coverImage: "/images/Adam-Eve4/cover.png",
-    description:
-      "A magical celebration overflowing with love, laughter, and unforgettable moments.",
-    photos: ["cover.png", "2.png", "3.png"],
+    title: "Dancing in Patan",
+    description: "Warm lamps and a first dance in a brick courtyard.",
+    photos: [
+      "/images/Adam-Eve4/cover.webp",
+      "/images/Adam-Eve4/2.webp",
+      "/images/Adam-Eve4/3.webp",
+    ],
   },
   {
     id: 5,
-    coupleName: "Jane & John",
-    coverImage: "/images/Adam-Eve5/cover.png",
-    description:
-      "Every moment captured reflected the joy and love that made this wedding truly special.",
-    photos: ["cover.png", "2.png", "3.png"],
+    title: "A Wedding at Home",
+    description: "An intimate family wedding with jasmine, crimson silk and a shower of petals.",
+    photos: [
+      "/images/Adam-Eve5/cover.webp",
+      "/images/Adam-Eve5/2.webp",
+      "/images/Adam-Eve5/3.webp",
+    ],
   },
   {
     id: 6,
-    coupleName: "Jane & John",
-    coverImage: "/images/Adam-Eve6/cover.png",
-    description:
-      "A day filled with magical moments, laughter, and memories that will be cherished forever.",
-    photos: ["cover.png", "2.png", "3.png"],
+    title: "Dawn in the Foothills",
+    description: "Golden morning light on a foothill wedding with open grass and mountain views.",
+    photos: [
+      "/images/Adam-Eve6/cover.webp",
+      "/images/Adam-Eve6/2.webp",
+      "/images/Adam-Eve6/3.webp",
+    ],
   },
 ];

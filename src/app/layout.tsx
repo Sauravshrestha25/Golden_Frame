@@ -44,10 +44,10 @@ const tangerine = Tangerine({
 
 
 export const metadata: Metadata = {
-  title: "Karma Productions",
+  title: "Golden Frame",
   description: "Wedding photography journals & bookings",
   icons: {
-    icon: "/logo.svg",
+    icon: "/golden-frame-logo.png",
   },
 };
 
@@ -76,8 +76,8 @@ export default function RootLayout({
             {/* Brand & Mission Column */}
             <div className="hidden sm:block md:col-span-1 text-center md:text-left">
               <Image
-                src="/nav_logo.png"
-                alt="Karma Productions Logo"
+                src="/golden-frame-logo.png"
+                alt="Golden Frame Logo"
                 width={120}
                 height={120}
                 className=" mx-auto md:mx-0 mb-4"
@@ -121,7 +121,7 @@ export default function RootLayout({
                   </a>
                 </li>
                 <li className='flex items-center justify-center md:justify-start'>
-                  <FaLocationArrow className='mr-2' /><a href="https://maps.app.goo.gl/nCQfdcRw5pVweCxm8">Karma Productions, kathmandu</a>
+                  <FaLocationArrow className='mr-2' /><a href="https://maps.app.goo.gl/nCQfdcRw5pVweCxm8">Golden Frame, Kathmandu</a>
                 </li>
 
 
@@ -141,7 +141,7 @@ export default function RootLayout({
 
           </div>
 
-          <p>  &copy; 2025 Karma Productions. All rights reserved.</p>
+          <p>  &copy; 2025 Golden Frame. All rights reserved.</p>
         </footer>
       </body>
     </html>

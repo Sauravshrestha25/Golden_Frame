@@ -80,7 +80,7 @@ export default function GalleryPage() {
 
     return (
         <section
-            className="bg-light-gray text-gray-700 sm:pb-40  md:bg-[url('/images/bg_01.png')] bg-cover"
+            className="bg-light-gray text-gray-700 sm:pb-40 md:bg-[url('/images/wedding-gallery-backdrop.webp')] bg-cover"
             id="gallery"
         >
             <Navbar className="text-gray-900" />
@@ -96,9 +96,7 @@ export default function GalleryPage() {
                 ref={paraRef}
                 className="font-marcellus text-md sm:text-xl sm:max-w-6xl mx-auto p-4 leading-relaxed text-center mb-24"
             >
-                Explore all the unforgettable stories we had the honor of capturing. From
-                heartfelt moments to joyous celebrations, each frame tells a unique tale.
-                These are the memories we treasure and are proud to share with you.
+                Explore six AI-generated wedding concepts, from family ceremonies to garden receptions.
             </p>
 
             <div className="max-w-md sm:max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:px-12 ">
@@ -111,20 +109,20 @@ export default function GalleryPage() {
                             className="relative group overflow-hidden shadow-xl cursor-pointer h-96"
                         >
                             <Image
-                                src={album.coverImage}
-                                alt={album.coupleName}
+                                src={album.photos[0]}
+                                alt={album.title}
                                 width={600}
                                 height={400}
-                                className="w-full h-full object-cover transform transition-transform duration-500 group-hover:scale-105"
+                                className="w-full h-full object-cover object-[center_35%] transform transition-transform duration-500 group-hover:scale-105"
                             />
                             <div className="absolute inset-0 hover:backdrop-blur-md flex items-center justify-center opacity-0 transition-opacity duration-500 group-hover:opacity-100">
                                 <h3 className="text-3xl font-great-vibes text-white tracking-wider">
-                                    {album.coupleName}
+                                    {album.title}
                                 </h3>
                             </div>
                         </div>
                         <h3 className="block sm:hidden text-3xl font-great-vibes text-black text-center p-2 tracking-wider">
-                            {album.coupleName}
+                            {album.title}
                         </h3>
                     </Link>
                 ))}
